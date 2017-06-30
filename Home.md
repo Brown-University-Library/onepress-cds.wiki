@@ -1,1 +1,27 @@
-Welcome to the onepress-cds wiki!
+_Our notes on how we did things in 2017._
+
+# Dev process
+The github repo (of which this wiki is a part) is for the theme we are using called onepress-cds. This only covers appearance and function; the content is found on the hosted Wordpress.
+
+# Workflow
+Changes are tested on local instances, which are then pushed to the github repo, which is intermittently pulled down onto WorfDev.
+
+# Issues list
+We have been maintaining our to-do list as an issues list belonging to this repo.
+
+# Catlist-based listings
+Many (all?) of the dynamic listings in the site use the catlist shortcode. These lists can look quite different, and the formatting of these listings is set in a variety of places -- including in the catlist shortcode, the theme CSS, and (in extreme cases) in [custom catlist templates](https://github.com/picandocodigo/List-Category-Posts/wiki/Template-System).
+
+## Front-page featured projects
+The front page has a listing of featured projects -- this is achieved through a custom template defined at [/wp-content/themes/onepress-cds/list-category-posts/project-list-front-page.php](https://github.com/Brown-University-Library/onepress-cds/blob/master/list-category-posts/project-list-front-page.php) and in the CSS at [/wp-content/themes/onepress-cds/style.css](https://github.com/Brown-University-Library/onepress-cds/blob/master/style.css). The three featured projects are pulled randomly from the list of all projects using a catlist option. We investigated whether it’s possible to have those three random projects then alpha-sorted, but it’s [not a supported feature](https://github.com/picandocodigo/List-Category-Posts/issues/242) at the moment. 
+
+## People page
+
+### Alumni list
+The People-page alumni list is powered by catlist. Each person is created as a post and given the category alumni. Catlist then pulls the whole thing using `[catlist name=alumni orderby=name order=asc numberposts=-1]`. In order to have it respect sorting by last name, the permalink for each post has to be changed. For example, the post Paul Canton needs to have its permalink be `~/canton-paul`. 
+
+### Current staff and student list
+At the moment, the current staff and students on the site are made as pages rather than posts. They are arranged on the page with the Shortcodes Ultimate plugin. After launch, it would probably be ideal to convert current staff and students into posts and use catlist. The advantage of this is converting people to alumni would be relatively easy, as we would just turn the category from “people” to “alumni.” If we were using catlist, we would want to make the person’s photo to be the featured photo on the post. We would certainly have to restyle the catlist output to have it look like it currently does with Shortcodes Ultimate.
+
+# Plugins used
+(fill this in ...)
