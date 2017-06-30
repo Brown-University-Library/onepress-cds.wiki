@@ -18,7 +18,7 @@ The front page has a listing of featured projects -- this is achieved through a 
 ## People page
 
 ### Alumni list
-The People-page alumni list is powered by catlist. Each person is created as a post and given the category alumni. Catlist then pulls the whole thing using `\\\[catlist name=alumni orderby=name order=asc numberposts=-1\\\]`. In order to have it respect sorting by last name, the permalink for each post has to be changed. For example, the post Paul Canton needs to have its permalink be `~/canton-paul`. 
+The People-page alumni list is powered by catlist. Each person is created as a post and given the category alumni. Catlist then pulls the whole thing using `[catlist name=alumni orderby=name order=asc numberposts=-1]`. In order to have it respect sorting by last name, the permalink for each post has to be changed. For example, the post Paul Canton needs to have its permalink be `~/canton-paul`. 
 
 ### Current staff and student list
 At the moment, the current staff and students on the site are made as pages rather than posts. They are arranged on the page with the Shortcodes Ultimate plugin. After launch, it would probably be ideal to convert current staff and students into posts and use catlist. The advantage of this is converting people to alumni would be relatively easy, as we would just turn the category from “people” to “alumni.” If we were using catlist, we would want to make the person’s photo to be the featured photo on the post. We would certainly have to restyle the catlist output to have it look like it currently does with Shortcodes Ultimate.
