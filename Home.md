@@ -23,5 +23,11 @@ The People-page alumni list is powered by catlist. Each person is created as a p
 ### Current staff and student list
 At the moment, the current staff and students on the site are made as pages rather than posts. They are arranged on the page with the Shortcodes Ultimate plugin. After launch, it would probably be ideal to convert current staff and students into posts and use catlist. The advantage of this is converting people to alumni would be relatively easy, as we would just turn the category from “people” to “alumni.” If we were using catlist, we would want to make the person’s photo to be the featured photo on the post. We would certainly have to restyle the catlist output to have it look like it currently does with Shortcodes Ultimate.
 
+# Calendar
+
+There are a number of calendars used in the site - typically for workshop listings. They can be found on the front page as well as all the expertise pages and people pages.
+
+These are inserted using a shortcode `[cds_cal]`, which is defined in [functions.php](/Brown-University-Library/onepress-cds/blob/master/functions.php) -- look for the function `get_cds_calendar()`
+
 # Plugins used
 (fill this in ...)
