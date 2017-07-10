@@ -17,7 +17,7 @@ The front page has a listing of featured projects -- this is achieved through a 
 
 ## Expertise pages' featured projects listing
 
-Use the following shortcode: `[catlist name=CATEGORY_NAME orderby=name order=asc numberposts=-1]`
+Use the following shortcode: `[catlist name=CATEGORY_NAME orderby=name order=asc numberposts=-1]`. If we wanted to add thumbnails to the lists, we could add in the following `thumbnail=yes force_thumbnail=yes thumbnail_size=medium` to the short code.
 
 ## People page
 
