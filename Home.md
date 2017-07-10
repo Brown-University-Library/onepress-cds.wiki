@@ -42,7 +42,7 @@ There are a number of calendars used in the site - typically for workshop listin
 These are inserted using a shortcode `[cds_cal]`, which is defined in [functions.php](/Brown-University-Library/onepress-cds/blob/master/functions.php) -- look for the function `get_cds_calendar()`
 
 # Plugins used
-
-# Plugins used
-*Page Links To*
-Used to create dummy posts that appear in catlists, but that only bounce the browser to an external URL.
+- [List Category Posts](https://github.com/picandocodigo/List-Category-Posts) (AKA catlist)
+- [Shortcodes Ultimate](https://gndev.info/shortcodes-ultimate/)
+- [Page Links To](http://txfx.net/wordpress-plugins/page-links-to/)
+- [Disable Comments](https://wordpress.org/plugins/disable-comments/)
