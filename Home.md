@@ -10,7 +10,7 @@ Changes are tested on local instances, which are then pushed to the github repo,
 We have been maintaining our to-do list as an issues list belonging to this repo.
 
 # Catlist-based listings
-Many (all?) of the dynamic listings in the site use the catlist shortcode. These lists can look quite different, and the formatting of these listings is set in a variety of places -- including in the catlist shortcode, the theme CSS, and (in extreme cases) in [custom catlist templates](https://github.com/picandocodigo/List-Category-Posts/wiki/Template-System).
+Many (all?) of the dynamic listings in the site use the catlist shortcode. These lists can look quite different, and the formatting of these listings is set in a variety of places -- including in [the catlist shortcode](https://wordpress.org/plugins/list-category-posts/), the theme CSS, and (in extreme cases) in [custom catlist templates](https://github.com/picandocodigo/List-Category-Posts/wiki/Template-System).
 
 ## Front-page featured projects
 The front page has a listing of featured projects -- this is achieved through a custom template defined at [/wp-content/themes/onepress-cds/list-category-posts/project-list-front-page.php](https://github.com/Brown-University-Library/onepress-cds/blob/master/list-category-posts/project-list-front-page.php) and in the CSS at [/wp-content/themes/onepress-cds/style.css](https://github.com/Brown-University-Library/onepress-cds/blob/master/style.css). The three featured projects are pulled randomly from the list of all projects using a catlist option. We investigated whether it’s possible to have those three random projects then alpha-sorted, but it’s [not a supported feature](https://github.com/picandocodigo/List-Category-Posts/issues/242) at the moment. 
