@@ -15,6 +15,10 @@ Many (all?) of the dynamic listings in the site use the catlist shortcode. These
 ## Front-page featured projects
 The front page has a listing of featured projects -- this is achieved through a custom template defined at [/wp-content/themes/onepress-cds/list-category-posts/project-list-front-page.php](https://github.com/Brown-University-Library/onepress-cds/blob/master/list-category-posts/project-list-front-page.php) and in the CSS at [/wp-content/themes/onepress-cds/style.css](https://github.com/Brown-University-Library/onepress-cds/blob/master/style.css). The three featured projects are pulled randomly from the list of all projects using a catlist option. We investigated whether it’s possible to have those three random projects then alpha-sorted, but it’s [not a supported feature](https://github.com/picandocodigo/List-Category-Posts/issues/242) at the moment. 
 
+## Expertise pages' featured projects listing
+
+Use the following shortcode: `[catlist name=CATEGORY_NAME orderby=name order=asc numberposts=-1]`
+
 ## People page
 
 ### Alumni list
