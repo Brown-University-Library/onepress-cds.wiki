@@ -41,6 +41,12 @@ There are a number of calendars used in the site - typically for workshop listin
 
 These are inserted using a shortcode `[cds_cal]`, which is defined in [functions.php](/Brown-University-Library/onepress-cds/blob/master/functions.php) -- look for the function `get_cds_calendar()`
 
+The shortcode has a couple of options:
+- `scope` can be `next_7_days` or `this_year` -- e.g. `[cds_cal scope="this_year"]`
+- `tag` (TO BE DOCUMENTED ONCE IMPLEMENTED)
+
+It uses the LiveWhale calendar API - which is [explored here](https://livewhale.desk.com/customer/portal/topics/626062-livewhale-api/articles?b_id=4245)
+
 # Plugins used
 - [List Category Posts](https://github.com/picandocodigo/List-Category-Posts) (AKA catlist)
 - [Shortcodes Ultimate](https://gndev.info/shortcodes-ultimate/)
