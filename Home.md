@@ -47,6 +47,8 @@ The shortcode has a couple of options:
 
 It uses the LiveWhale calendar API - which is [explored here](https://livewhale.desk.com/customer/portal/topics/626062-livewhale-api/articles?b_id=4245)
 
+(This shortcode was developed by PR)
+
 # Plugins used
 - [List Category Posts](https://github.com/picandocodigo/List-Category-Posts) (AKA catlist)
 - [Shortcodes Ultimate](https://gndev.info/shortcodes-ultimate/)
