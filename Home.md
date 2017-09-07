@@ -45,7 +45,7 @@ The shortcode has a couple of options:
 - `scope` can be `next_7_days` or `this_year` -- e.g. `[cds_cal scope="this_year"]`
 - `category` as defined in LiveWhale calendar -- e.g. `[cds_cal category="Workshop"]`
 
-It uses the LiveWhale calendar API - which is [explored here](https://livewhale.desk.com/customer/portal/topics/626062-livewhale-api/articles?b_id=4245)
+It uses the LiveWhale calendar API - which is [explored here](https://livewhale.desk.com/customer/portal/topics/626062-livewhale-api/articles?b_id=4245) It pulls from the calendar [all items tagged with #CDS](https://brownlibrary.lwcal.com/live/rss/events/tag/CDS/)
 
 (This shortcode was developed by PR)
 
