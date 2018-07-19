@@ -47,6 +47,8 @@ The shortcode has a couple of options:
 
 It uses the LiveWhale calendar API - which is [explored here](https://livewhale.desk.com/customer/portal/topics/626062-livewhale-api/articles?b_id=4245) It pulls from the calendar [all items tagged with #CDS](https://brownlibrary.lwcal.com/live/rss/events/tag/CDS/)
 
+Note that currently there is a hard-coded heading for the front page that is only displayed when there are events to show. This is a kludge (nothing like that should be hard-coded in PHP) -- the heading text should really be passed as an argument of the shortcode from the WP code itself.
+
 (This shortcode was developed by PR)
 
 # Plugins used
