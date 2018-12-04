@@ -19,6 +19,14 @@ The front page has a listing of featured projects -- this is achieved through a 
 
 Use the following shortcode: `[catlist name=CATEGORY_NAME orderby=name order=asc numberposts=-1]`. If we wanted to add thumbnails to the lists, we could add in the following `thumbnail=yes force_thumbnail=yes thumbnail_size=medium` to the short code.
 
+## Projects page
+
+The *Featured projects* and *Mellon Projects* sections are maintained manually (i.e. through editing the HTML). The *Other projects* and *Special Collections Projects* listings are generated automatically but pulling from categories.
+
+*Other projects* pulls from the category *Web site location &rarr; Projects page - other projects* (which is category #256)
+
+*Special Collections Projects* pulls from the category *Project &rarr; Digital Library Collection* (which is category #2)
+
 ## People page
 
 ### Alumni list
@@ -29,7 +37,7 @@ At the moment, the current staff and students on the site are made as pages rath
 
 ## Project pages _not_ hosted on Wordpress
 
-Some projects link straight to a resource e.g. Andrew's DMP projects; however, `catlist` pulls from posts.
+Some projects link straight to a resource e.g. Andrew's DMP projects, the Mellon projects; however, `catlist` pulls from posts.
 
 Create an empty post with a title and assign one or more categories (so it will show up on the `catlist` listing). At the bottom, use the *Page Links To* section to point to the external URL.
 
