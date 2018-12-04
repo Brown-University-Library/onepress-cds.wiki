@@ -37,9 +37,9 @@ At the moment, the current staff and students on the site are made as pages rath
 
 ## Project pages _not_ hosted on Wordpress
 
-Some projects link straight to a resource e.g. Andrew's DMP projects, the Mellon projects; however, `catlist` pulls from posts.
+Some projects link straight to a resource e.g. Andrew's DMP projects, the Mellon projects. However, `catlist` pulls from posts -- so you need to create a post as a placeholder, then put a *redirect* on that post to the eventual target page.
 
-Create an empty post with a title and assign one or more categories (so it will show up on the `catlist` listing). At the bottom, use the *Page Links To* section to point to the external URL.
+Here's how to do that: create an empty post with a title and assign one or more categories (so it will show up on the `catlist` listing). At the bottom, use the *Page Links To* section to point to the external URL.
 
 Now, the entry appears in the `catlist` listing and links directly to an external URL.
 
